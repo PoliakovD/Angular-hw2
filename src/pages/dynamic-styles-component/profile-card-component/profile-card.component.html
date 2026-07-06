@@ -1,0 +1,15 @@
+<div [class.role-admin]="profile.role =='admin'" class="card">
+  <h2 [class.green]="rating>=80"
+      [class.red]="rating<80">
+    {{ profile.name }}
+  </h2>
+  <img src='/assets/avatar.jpg' alt="avatar"
+       [ngStyle]="{'width' : rating + '%', 'height':rating + '%'}" >
+  <p>{{ profile.role }}</p>
+  <input type="checkbox" name="IsOnline" [(ngModel)]="profile.isOnline" />
+  <p [class.status-online]="profile.isOnline"
+     [class.status-offline]="!profile.isOnline">
+    {{ profile.isOnline ? 'online' : 'offline' }}</p>
+  <p>Rating: {{ rating.toFixed(1) }}%</p>
+</div>
+

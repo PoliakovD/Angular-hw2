@@ -1,0 +1,39 @@
+<div class="login-container">
+  <h2>Авторизация</h2>
+
+  <form [formGroup]="loginForm" (ngSubmit)="onSubmit(loginForm.value)">
+
+    <div class="form-group">
+      <label for="email">Email:</label>
+      <input
+        id="email"
+        type="email"
+        formControlName="email"
+        placeholder="example@mail.com"
+      />
+
+      @if (loginForm.get('email')?.touched && loginForm.get('email')?.invalid) {
+        <small class="error-text">Введите корректный email</small>
+      }
+    </div>
+
+
+    <div class="form-group">
+      <label for="password">Пароль:</label>
+      <input
+        id="password"
+        type="password"
+        formControlName="password"
+        placeholder="Введите пароль"
+      />
+      @if (loginForm.get('password')?.touched && loginForm.get('password')?.invalid) {
+        <small class="error-text">Пароль обязателен для заполнения</small>
+      }
+    </div>
+
+
+    <button type="submit" [disabled]="!loginForm.valid" class="submit-btn">
+      Войти
+    </button>
+  </form>
+</div>

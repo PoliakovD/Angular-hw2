@@ -1,0 +1,22 @@
+.role-admin {
+  background: cadetblue;
+}
+.status-online{
+  color: green;
+  font-style: italic ;
+}
+.status-offline{
+  color: orange;
+  font-style: italic ;
+
+}
+.green {
+  color: green;
+}
+.red{
+  color: red;
+}
+.card {
+  width: 200px;
+  height:200px
+}

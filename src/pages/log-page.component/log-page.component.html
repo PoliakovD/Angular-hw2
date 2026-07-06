@@ -1,0 +1,5 @@
+<button [class.logEnabled]="this.logger.isEnabled()"
+        [class.logDisabled]="!this.logger.isEnabled()"
+        (click)="changeLogging()">Включить/Выключить Логгирование
+</button>
+<app-parent-child></app-parent-child>

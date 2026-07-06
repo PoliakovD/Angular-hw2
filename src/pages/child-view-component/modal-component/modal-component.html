@@ -1,0 +1,10 @@
+@if (isOpen()) {
+  <div class="modal-overlay">
+    <div class="modal-window">
+      <button #closeBtn class="close-btn">&times;</button>
+      <div class="modal-body">
+        <ng-content></ng-content>
+      </div>
+    </div>
+  </div>
+}
